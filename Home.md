@@ -1,7 +1,7 @@
 # API
 ## return code
 - 0:succeed
-- >0: failed, error message will be put into msg field
+- big than 0: failed, error message will be put into msg field
 
 ## Latest Simulations
 url: http://xxx.xxx.com/simulationslist/latest/<limit>
