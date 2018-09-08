@@ -1,4 +1,8 @@
 # API
+## return code
+0:succeed
+>0: failed, error message will be put into msg field
+
 ## Latest Simulations
 url: http://xxx.xxx.com/simulationslist/latest/<limit>
 method:GET
@@ -6,7 +10,9 @@ paramenter:
 1. limit --> item count of return list
 return:
 {
-
+  code:0
+  data:[{'title':'xxxx', 'pub_date':'2018-09-20'},{}],
+  msg:'succeed'
 }
 
 ## Most popular Simulations
@@ -28,3 +34,12 @@ url: http://xxx.xxx.com/simulations/<simulations_id>
 method:GET
 paramenter:
 1. simulations_id --> simulations id
+
+
+## Download Simulations
+url: http://xxx.xxx.com/simulations/download/<simulations_id>
+method:POST
+paramenter:
+1. simulations_id --> simulations id
+post paramenter:
+1. email 
