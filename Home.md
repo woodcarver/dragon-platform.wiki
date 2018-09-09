@@ -5,10 +5,11 @@
 
 ## Latest Simulations
 ```
-url: http://xxx.xxx.com/simulationslist/latest/<limit>
+url: http://xxx.xxx.com/simulationslist/latest/<page_size>/<page_offset>
 method:GET
 paramenter:
-1. limit --> item count of return list
+1. page_size --> one page size
+2. page_offset --> page number
 return:
 {
   code:0
@@ -19,10 +20,11 @@ return:
 
 ## Most popular Simulations
 ```
-url: http://xxx.xxx.com/simulationslist/popular/<limit>
+url: http://xxx.xxx.com/simulationslist/popular/<page_size>/<page_offset>
 method:GET
 paramenter:
-1. limit --> item count of return list
+1. page_size --> one page size
+2. page_offset --> page number
 ```
 
 ## Simulations list
