@@ -41,7 +41,7 @@ paramenter:
 url: http://xxx.xxx.com/simulations/<simulations_id>
 method:GET
 paramenter:
-1. simulations_id --> simulations id
+1. simulations_id --> simulation id
 ```
 
 ## Download Simulations
@@ -49,7 +49,7 @@ paramenter:
 url: http://xxx.xxx.com/simulations/download/<simulations_id>
 method:POST
 paramenter:
-1. simulations_id --> simulations id
+1. simulations_id --> simulation id
 post paramenter:
 1. email 
 ```
