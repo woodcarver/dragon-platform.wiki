@@ -5,7 +5,7 @@
 
 ## Latest Simulations
 ```
-url: http://xxx.xxx.com/simulationslist/latest/<page_size>/<page_offset>
+url: http://xxx.xxx.com/simulationlist/latest/<page_size>/<page_offset>
 method:GET
 paramenter:
 1. page_size --> one page size
@@ -20,7 +20,7 @@ return:
 
 ## Most popular Simulations
 ```
-url: http://xxx.xxx.com/simulationslist/popular/<page_size>/<page_offset>
+url: http://xxx.xxx.com/simulationlist/popular/<page_size>/<page_offset>
 method:GET
 paramenter:
 1. page_size --> one page size
@@ -29,7 +29,7 @@ paramenter:
 
 ## Simulations list
 ```
-url: http://xxx.xxx.com/simulationslist/all/<page_size>/<page_offset>
+url: http://xxx.xxx.com/simulationlist/all/<page_size>/<page_offset>
 method:GET
 paramenter:
 1. page_size --> one page size
