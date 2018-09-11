@@ -5,7 +5,7 @@
 
 ## Latest Simulations
 ```
-url: http://xxx.xxx.com/simulationlist/latest/<page_size>/<page_offset>
+url: http://xxx.xxx.com/simulations/list/latest/<page_size>/<page_offset>
 method:GET
 paramenter:
 1. page_size --> one page size
@@ -20,7 +20,7 @@ return:
 
 ## Most popular Simulations
 ```
-url: http://xxx.xxx.com/simulationlist/popular/<page_size>/<page_offset>
+url: http://xxx.xxx.com/simulations/list/popular/<page_size>/<page_offset>
 method:GET
 paramenter:
 1. page_size --> one page size
@@ -29,16 +29,17 @@ paramenter:
 
 ## Simulations list
 ```
-url: http://xxx.xxx.com/simulationlist/all/<page_size>/<page_offset>
+url: http://xxx.xxx.com/simulation/list/all/<page_size>/<page_offset>/<order_by>
 method:GET
 paramenter:
 1. page_size --> one page size
 2. page_offset --> page number
+3. order_by(selected) --> sorted column
 ```
 
 ## Simulations Detail
 ```
-url: http://xxx.xxx.com/simulations/<simulations_id>
+url: http://xxx.xxx.com/simulations/detail/<simulations_id>
 method:GET
 paramenter:
 1. simulations_id --> simulation id
