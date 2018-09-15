@@ -54,3 +54,18 @@ paramenter:
 post paramenter:
 1. email 
 ```
+
+
+## preview
+```
+url: http://xxx.xxx.com/simulations/preview/<simulations_id>
+method:GET
+paramenter:
+1. simulations_id --> simulation id
+return:
+{
+  code:0
+  data:[{'title':'xxxx', 'pub_date':'2018-09-20'},{}],
+  msg:'succeed'
+}
+```
