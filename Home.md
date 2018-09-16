@@ -139,14 +139,23 @@ post paramenter:
 
 ## preview
 ```
-url: http://xxx.xxx.com/simulations/preview/<simulations_id>
+url: http://xxx.xxx.com/simulations/preview/<simulations_id>/<time_range>/<stellar_type>/<popular_type>
 method:GET
 paramenter:
 1. simulations_id --> simulation id
 return:
 {
-  code:0
-  data:[{'title':'xxxx', 'pub_date':'2018-09-20'},{}],
-  msg:'succeed'
+code: 0,
+data: {
+create_time: "2018-09-16 00:00:00",
+file_name: "x",
+id: 1,
+kw: "1",
+luminosity: "1",
+mass: "1",
+metallicity: "1",
+nbody_time: "x",
+temperature: "1"
+}
 }
 ```
